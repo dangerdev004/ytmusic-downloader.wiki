@@ -11,7 +11,10 @@ By default this script downloads music to your "**Music**" folder. And playlists
 
 ## Install dependencies
 1. On **Linux/MacOS/BSD/Windows** refer to:
-[yt-dlp Github](https://github.com/yt-dlp/yt-dlp#installation)
+>[yt-dlp Github](https://github.com/yt-dlp/yt-dlp#installation)
+
+>[ffmpeg website](https://ffmpeg.org/download.html)
+
 
 2. On **Android(termux)**
 <p><code>pkg install python ffmpeg</code>
