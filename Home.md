@@ -7,6 +7,8 @@ By default this script downloads music to your "**Music**" folder. And playlists
 2. On **Android** 
 <p><code>sed -i 's/\\/sdcard/**your_folder**/g' musicandroid.sh </code>
 
+#### Or you can do it manually with a text editor
+
 ## Install dependencies
 1. On **Linux/MacOS/BSD/Windows** refer to:
 [yt-dlp Github](https://github.com/yt-dlp/yt-dlp#installation)
