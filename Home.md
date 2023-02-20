@@ -42,7 +42,7 @@ There are plenty of ways to do so but the best way is git bash.
 
 ## FFmpeg error on windows
 This is a common error
-1. Locate where you installed ffmpeg if downloaded using winget go to %localappdata%\Microsoft\Winget\Packages\**FFmpeg Folder**\bin
+1. Locate where you installed ffmpeg if downloaded using winget go to %localappdata%\Microsoft\Winget\Packages\ **FFmpeg Folder** \bin
 2. Go to Settings > System > About > Advanced System Settings > Environment Variables > System Variables
 3. Select ****PATH**** variable > Edit > New > Enter the location of **bin** in **ffmpeg folder**
 4. Click OK
