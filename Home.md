@@ -15,6 +15,8 @@ By default this script downloads music to your "**Music**" folder. And playlists
 
 >[ffmpeg website](https://ffmpeg.org/download.html)
 
+>[for running shell scripts on windows](https://git-scm.com/downloads)
+
 
 2. On **Android(termux)**
 <p><code>pkg install python ffmpeg</code>
@@ -30,3 +32,10 @@ There are a number of ways to solve this problem these are as follows:
 
 ## Permession Denied error on Android(termux):
 Give **Termux** app permission for files.
+
+## How to run shell scripts on windows 
+There are plenty of ways to do so but the best way is git bash.
+1. Download **Git Bash** from the link above
+2. Open Git Bash
+3. Clone the repo in the folder. User specific folder is recommended for ease of use. You can also download zip and extract it.
+4. Go to git bash and run the script as normally (Read README)
