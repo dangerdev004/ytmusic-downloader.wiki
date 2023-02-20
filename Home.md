@@ -1,21 +1,11 @@
 # Welcome to the ytmusic-downloader wiki!
-## Changing the target folder 
-By default this script downloads music to your "**Music**" folder. And playlists in the folder named as title of playlist inside **Music** folder. To change the folder you can change the paths in the script manually or by using:
-1. On **Bash/Zsh**
-<p><code>sed -i 's/~/**your_folder**/g' musicdownloader.sh </code>
-
-2. On **Android** 
-<p><code>sed -i 's/\\/sdcard/**your_folder**/g' musicandroid.sh </code>
-
-#### Or you can do it manually with a text editor
-
 ## Install dependencies
 1. On **Linux/MacOS/BSD/Windows** refer to:
 >[yt-dlp Github](https://github.com/yt-dlp/yt-dlp#installation)
 
 >[ffmpeg website](https://ffmpeg.org/download.html)
 
->[for running shell scripts on windows](https://git-scm.com/downloads)
+>[install python](https://www.python.org/downloads/)
 
 
 2. On **Android(termux)**
@@ -33,13 +23,6 @@ There are a number of ways to solve this problem these are as follows:
 ## Permession Denied error on Android(termux):
 Give **Termux** app permission for files.
 
-## How to run shell scripts on windows 
-There are plenty of ways to do so but the best way is git bash.
-1. Download **Git Bash** from the link above
-2. Open Git Bash
-3. Clone the repo in the folder. User specific folder is recommended for ease of use. You can also download zip and extract it.
-4. Go to git bash and run the script as normally (Read README)
-
 ## FFmpeg error on windows
 This is a common error
 1. Locate where you installed ffmpeg if downloaded using winget go to %localappdata%\Microsoft\Winget\Packages\ **FFmpeg Folder** \bin
@@ -52,3 +35,5 @@ This is a common error
    <p><code>ffmpeg -version</code></p>
    
    If you get info of ffmpeg then ffmpeg is installed correctly for entire system.  
+
+
