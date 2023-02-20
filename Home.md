@@ -5,7 +5,7 @@ By default this script downloads music to your "**Music**" folder. And playlists
 <p><code>sed -i 's/~/**your_folder**/g' musicdownloader.sh </code>
 
 2. On **Android** 
-<p><code>sed -i 's/\\/sdcard/**your_folder**/g' musicandroid.sh </code>
+<p><code>sed -i 's/\\/sdcard/**your_folder**/g' musicdownloader.sh </code>
 
 #### Or you can do it manually with a text editor
 
