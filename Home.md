@@ -39,3 +39,16 @@ There are plenty of ways to do so but the best way is git bash.
 2. Open Git Bash
 3. Clone the repo in the folder. User specific folder is recommended for ease of use. You can also download zip and extract it.
 4. Go to git bash and run the script as normally (Read README)
+
+## FFmpeg error on windows
+This is a common error
+1. Locate where you installed ffmpeg if downloaded using winget go to %localappdata%\Microsoft\Winget\Packages\**FFmpeg Folder**\bin
+2. Go to Settings > System > About > Advanced System Settings > Environment Variables > System Variables
+3. Select ****PATH**** variable > Edit > New > Enter the location of **bin** in **ffmpeg folder**
+4. Click OK
+5. Click Ok
+6. Click Apply and close the windows
+7. Open powershell/CMD and type 
+   <p><code>ffmpeg -version</code></p>
+   
+   If you get info of ffmpeg then ffmpeg is installed correctly for entire system.  
