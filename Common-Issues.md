@@ -11,11 +11,12 @@ By default this script downloads music to your "**Music**" folder. And playlists
 
 ## Install dependencies
 1. On **Linux/MacOS/BSD/Windows** refer to:
->[yt-dlp Github](https://github.com/yt-dlp/yt-dlp#installation)
 
->[ffmpeg website](https://ffmpeg.org/download.html)
+[yt-dlp Github](https://github.com/yt-dlp/yt-dlp#installation)
 
->[for running shell scripts on windows](https://git-scm.com/downloads)
+[ffmpeg Website](https://ffmpeg.org/download.html)
+
+[For running shell scripts on windows](https://git-scm.com/downloads)
 
 
 2. On **Android(termux)**
@@ -35,8 +36,8 @@ Give **Termux** app permission for files.
 
 ## How to run shell scripts on windows 
 There are plenty of ways to do so but the best way is git bash.
-1. Download **Git Bash** from the link above
-2. Open Git Bash
+1. Download **Git** from the link above
+2. Open Git Bash (Automatically installed with **git** setup)
 3. Clone the repo in the folder. User specific folder is recommended for ease of use. You can also download zip and extract it.
 4. Go to git bash and run the script as normally (Read README)
 
