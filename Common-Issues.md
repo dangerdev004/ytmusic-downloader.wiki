@@ -2,10 +2,10 @@
 ## Changing the target folder 
 By default this script downloads music to your "**Music**" folder. And playlists in the folder named as title of playlist inside **Music** folder. To change the folder you can change the paths in the script manually or by using:
 1. On **Bash/Zsh**
-<p><code>sed -i 's/~/**your_folder**/g' musicdownloader.sh </code>
+<p><code>sed -i 's/~/your_folder/g' musicdownloader.sh </code>
 
 2. On **Android** 
-<p><code>sed -i 's/\\/sdcard/**your_folder**/g' musicdownloader.sh </code>
+<p><code>sed -i 's/\\/sdcard/your_folder/g' musicdownloader.sh </code>
 
 #### Or you can do it manually with a text editor
 
