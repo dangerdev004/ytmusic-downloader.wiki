@@ -25,9 +25,10 @@ By default this script downloads music to your "**Music**" folder. And playlists
 
 ## Music player unable to detect songs on Android
 There are a number of ways to solve this problem these are as follows:
-1. Use VLC/Oto Music/Vinyl Music on android or
-2. Move <code>**.mp3**</code> file to some other location and back to music folder
-3. For playlists just move the <code>**.m3u**</code> file then back in music folder
+1. Use [VLC](https://play.google.com/store/apps/details?id=org.videolan.vlc) / [Oto Music](https://play.google.com/store/apps/details?id=com.piyush.music) / [Vinyl Music](https://f-droid.org/en/packages/com.poupa.vinylmusicplayer/) on android or
+2. On Oto Music/Vinyl Music Player you have to scan media folder manually.
+3. Move <code>**.mp3**</code> file to some other location and back to music folder
+4. For playlists just move the <code>**.m3u**</code> file then back in music folder
 
 #### Note: It is not necessary to use music folder but most music players search there only. It also keeps your files organized.
 
