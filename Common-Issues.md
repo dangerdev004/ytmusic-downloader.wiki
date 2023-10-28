@@ -1,3 +1,4 @@
+
 # Welcome to the ytmusic-downloader wiki!
 ## Changing the target folder 
 By default this script downloads music to your "**Music**" folder. And playlists in the folder named as title of playlist inside **Music** folder. To change the folder you can change the paths in the script manually or by using:
